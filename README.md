@@ -114,7 +114,6 @@ Some major findings:
 - **Matplotlib**
 - **Seaborn**
 - **Jupyter Notebook**
-- **GitHub**
 
 ---
 
